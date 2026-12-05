@@ -54,5 +54,6 @@ Study notes: [`course-notes/module-2-designing-production-grade-llm-infrastructu
 | [lecture-01-search-foundations-embeddings-retrieval.txt](./module-3/lecture-01-search-foundations-embeddings-retrieval.txt) | Search foundations, BM25, embeddings, hybrid search with RRF, re-ranking, embedding model selection |
 | [lecture-02-no-framework-rag-document-processing-chunking.txt](./module-3/lecture-02-no-framework-rag-document-processing-chunking.txt) | No-framework RAG: PDF and Word extraction, tables, metadata, chunking strategies, grounded answers |
 | [lecture-03-framework-rag-abstraction-layer-vector-storage.txt](./module-3/lecture-03-framework-rag-abstraction-layer-vector-storage.txt) | Framework RAG with LlamaIndex, ports and adapters, contract tests, vector databases (Chroma, Pinecone) |
+| [lecture-04-context-engineering-multi-tenant-retrieval-graphrag.txt](./module-3/lecture-04-context-engineering-multi-tenant-retrieval-graphrag.txt) | Multi-tenant retrieval and row-level security, pgvector, permission-aware filtering, context engineering, HyDE, iterative retrieval, compression, GraphRAG, RAG vs long context |
 
 Study notes: [`course-notes/module-3-retrieval-context-engineering-evaluation/`](../course-notes/module-3-retrieval-context-engineering-evaluation/)
