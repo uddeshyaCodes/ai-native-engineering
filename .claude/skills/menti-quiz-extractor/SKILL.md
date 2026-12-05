@@ -1,6 +1,7 @@
 ---
 name: menti-quiz-extractor
 description: Extract the real quiz questions and answer options from Mentimeter (menti.com) links shared for a lecture. Use when the user pastes menti.com links, asks for the in-lecture poll questions, or when quiz.md needs real stems instead of transcript-reconstructed ones.
+disable-model-invocation: true
 ---
 
 # Menti quiz extractor

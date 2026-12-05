@@ -1,6 +1,7 @@
 ---
 name: lecture-study-notes
 description: Generate study-material.md, important-questions.md and quiz.md for a lecture from its transcript, in this repo's course-notes format. Use when the user adds a transcript under transcripts/ and asks for study material, a quiz, important questions or revision notes.
+disable-model-invocation: true
 ---
 
 # Lecture study notes
