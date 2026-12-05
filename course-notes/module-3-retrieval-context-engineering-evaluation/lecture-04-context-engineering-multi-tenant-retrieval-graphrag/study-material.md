@@ -350,7 +350,7 @@ The LLM is given a **search tool** and decides what to search, when, and when to
 | Output | Original sentences copied word for word; nothing new written | LLM-written short summary note focused on the question; merges facts | Original text with low-information tokens dropped |
 | Pipeline | Split into sentences -> score query/sentence similarity -> select top sentences -> reassemble | Summariser LLM rewrites and merges -> short note + question to answering LLM | Tokenise -> drop some tokens, keep others -> give to answering LLM |
 | Reported saving | "Up to 75% fewer tokens" (compression ratio 4 by the formula: 100 / 25) | 50 to 75% (ratio 2 to 4 by the formula) | Not given |
-| Strengths | Does not hallucinate; fast inference; noise filtering | High compression ratio, coherence, downstream cost savings | Fine-grained |
+| Strengths | Does not hallucinate; fast inference; noise filtering | High compression ratio, coherence, downstream cost savings | Retains key information (not elaborated) |
 | Weaknesses | Limited compression, no synthesis, broken context, costly data preparation (needs every candidate sentence run through the target LM for training labels) | Possible **hallucination** or distorted facts; noise sensitivity | Possibly odd text |
 
 **Token example:** "The annual leave policy states that employees are allowed to carry over a maximum of 10 days" -> "annual leave policy: employees carry over maximum 10 days". Tool named: **LLMLingua** (captions: "LLM lingua").
@@ -396,7 +396,7 @@ Three components: **nodes** (entities such as people, projects, incidents), **ed
 | | Vector RAG | GraphRAG | Agentic RAG |
 |---|---|---|---|
 | Strength | Semantic search, scalability, multimodal embeddings, efficient on large data | Node connectivity and relationships; hierarchical knowledge; adds relational understanding | Decision making, optimisation, iterative refinement, dynamic task orchestration |
-| Cost | Lower | Higher indexing effort | Highest resources and latency |
+| Cost | Not stated | Not stated | Higher resources and latency than the other two (stated) |
 
 ### 8.5 GraphRAG indexing
 

@@ -96,7 +96,7 @@ Practice questions on multi-tenant retrieval, row-level security, pgvector, perm
 
 ### Q22. In the lecturer's 3-value example, which stored document is closest to the query vector (0.10, 0.20, 0.30)?
 
-**A.** "Diabetes treatment" (0.12, 0.25, 0.38) and "blood sugar management" (0.14, 0.27, 0.35) are close; "weather forecasting" (0.82, 0.15, 0.67) is far. Working (Euclidean distance, standard background; the lecturer did not compute it): diabetes treatment = sqrt(0.02^2 + 0.05^2 + 0.08^2) = sqrt(0.0004 + 0.0025 + 0.0064) = sqrt(0.0093) = 0.096; blood sugar = sqrt(0.04^2 + 0.07^2 + 0.05^2) = sqrt(0.0016 + 0.0049 + 0.0025) = sqrt(0.009) = 0.095; weather = sqrt(0.72^2 + 0.05^2 + 0.37^2) = about 0.81. So the two health documents are almost tied and the weather document is far; with cosine distance the order of the two close ones may differ.
+**A.** "Diabetes treatment" (0.12, 0.25, 0.38). Working (standard background; the lecturer did not compute it): cosine distance = 1 - cosine similarity gives about 0.0001 for diabetes treatment, 0.0028 for blood sugar management and 0.218 for weather forecasting, so diabetes treatment ranks first, then blood sugar, with weather far behind. Euclidean distance gives 0.096, 0.095 and 0.811, so the two health documents are almost tied under that metric; the cosine ranking is the one that matches the lecturer's "cosine distance" wording.
 
 ### Q23. What does `ORDER BY distance LIMIT 2` do?
 
