@@ -14,6 +14,7 @@ Study notes derived from lecture transcripts.
 |---|--------|--------|------------------------------|
 | 01 | [lecture-01-search-foundations-embeddings-retrieval](./lecture-01-search-foundations-embeddings-retrieval/) | Retrieval foundations and metrics (recall@K, MRR), BM25, semantic search and embeddings, chunking, HNSW and pgvector, hybrid search with RRF, cross-encoder re-ranking, embedding model and dimension selection | Prof. Sandeep Chakraborty (IIT Kharagpur); TAs: Srijit, Rudro |
 | 02 | [lecture-02-no-framework-rag-document-processing-chunking](./lecture-02-no-framework-rag-document-processing-chunking/) | No-framework RAG: PDF and Word extraction, tables, metadata, four chunking strategies, grounded answers, citations, refusal and cost | Instructor not named in transcript; TA runs the labs |
+| 03 | [lecture-03-framework-rag-abstraction-layer-vector-storage](./lecture-03-framework-rag-abstraction-layer-vector-storage/) | Framework RAG with LlamaIndex (nodes, index, retriever, query engine), ports and adapters with contract tests, vector databases (HNSW, Chroma, Pinecone), choosing a store | Instructor not named in transcript; TA runs the labs |
 
 Each lecture folder has:
 
