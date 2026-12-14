@@ -55,5 +55,6 @@ Study notes: [`course-notes/module-2-designing-production-grade-llm-infrastructu
 | [lecture-02-no-framework-rag-document-processing-chunking.txt](./module-3/lecture-02-no-framework-rag-document-processing-chunking.txt) | No-framework RAG: PDF and Word extraction, tables, metadata, chunking strategies, grounded answers |
 | [lecture-03-framework-rag-abstraction-layer-vector-storage.txt](./module-3/lecture-03-framework-rag-abstraction-layer-vector-storage.txt) | Framework RAG with LlamaIndex, ports and adapters, contract tests, vector databases (Chroma, Pinecone) |
 | [lecture-04-context-engineering-multi-tenant-retrieval-graphrag.txt](./module-3/lecture-04-context-engineering-multi-tenant-retrieval-graphrag.txt) | Multi-tenant retrieval and row-level security, pgvector, permission-aware filtering, context engineering, HyDE, iterative retrieval, compression, GraphRAG, RAG vs long context |
+| [lecture-05-rag-evaluation-llm-judges-adversarial-testing.txt](./module-3/lecture-05-rag-evaluation-llm-judges-adversarial-testing.txt) | RAG evaluation: golden sets, context precision and recall, faithfulness, answer relevancy, LLM as judge, calibration, adversarial testing |
 
 Study notes: [`course-notes/module-3-retrieval-context-engineering-evaluation/`](../course-notes/module-3-retrieval-context-engineering-evaluation/)
